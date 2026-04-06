@@ -1,4 +1,4 @@
 .git
 README.md
 .gitignore
-scripts/
+scripts/fix_image_extension.sh
