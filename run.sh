@@ -1,4 +1,6 @@
-/bin/bash
+#!/bin/bash
 
-stow -t ~/Imagens/wallpaper images
+WALL_DIR="${1:-$HOME/Imagens/wallpaper}"
+
+stow -t "$WALL_DIR" images
 stow scripts
